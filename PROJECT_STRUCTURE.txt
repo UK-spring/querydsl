@@ -1,0 +1,54 @@
+querydsl-lecture-project/
+├── build.gradle                    # Gradle 빌드 설정
+├── settings.gradle                 # Gradle 프로젝트 설정
+├── gradlew                         # Gradle 실행 스크립트
+├── .gitignore                      # Git 제외 파일
+├── README.md                       # 프로젝트 설명서
+│
+└── src/
+    ├── main/
+    │   ├── java/com/lecture/querydsl/
+    │   │   ├── QuerydslLectureApplication.java     # 메인 클래스
+    │   │   │
+    │   │   ├── config/
+    │   │   │   ├── QueryDslConfig.java             # QueryDSL 설정
+    │   │   │   └── InitData.java                   # 초기 데이터
+    │   │   │
+    │   │   ├── domain/                              # 엔티티
+    │   │   │   ├── Member.java
+    │   │   │   ├── Team.java
+    │   │   │   ├── Product.java
+    │   │   │   └── Category.java
+    │   │   │
+    │   │   ├── dto/                                 # DTO
+    │   │   │   ├── MemberSearchCondition.java
+    │   │   │   ├── MemberTeamDto.java               # @QueryProjection
+    │   │   │   ├── TeamStatDto.java                 # @QueryProjection
+    │   │   │   ├── ProductSearchCondition.java
+    │   │   │   └── ProductDto.java                  # @QueryProjection
+    │   │   │
+    │   │   ├── repository/                          # Repository
+    │   │   │   ├── MemberRepository.java
+    │   │   │   ├── MemberRepositoryCustom.java
+    │   │   │   ├── MemberRepositoryCustomImpl.java  # QueryDSL 구현
+    │   │   │   ├── TeamRepository.java
+    │   │   │   ├── ProductRepository.java
+    │   │   │   ├── ProductRepositoryCustom.java
+    │   │   │   ├── ProductRepositoryCustomImpl.java # QueryDSL 구현
+    │   │   │   └── CategoryRepository.java
+    │   │   │
+    │   │   └── controller/                          # REST API
+    │   │       ├── MemberController.java
+    │   │       └── ProductController.java
+    │   │
+    │   └── resources/
+    │       └── application.yml                      # Spring 설정
+    │
+    └── test/
+        └── java/com/lecture/querydsl/repository/
+            └── MemberRepositoryTest.java            # 통합 테스트
+
+총 파일 수:
+- Java 파일: 23개
+- 설정 파일: 4개 (build.gradle, settings.gradle, application.yml, .gitignore)
+- 문서: 2개 (README.md, PROJECT_STRUCTURE.txt)
